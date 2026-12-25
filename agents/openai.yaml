@@ -1,0 +1,15 @@
+interface:
+  display_name: AI Video Studio
+  short_description: Cinematic AI video production workflow
+  default_prompt: Use @ai-video-studio to plan and produce a polished cinematic video
+    from my idea, footage, or product. Optimize the story, visual direction, motion,
+    sound, and final quality before rendering.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
